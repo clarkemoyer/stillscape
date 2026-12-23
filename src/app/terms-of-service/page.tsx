@@ -28,9 +28,9 @@ export default function TermsOfService() {
       <h2 className="mb-3 mt-10 text-xl font-medium">1. What you may do</h2>
       <p className="mb-6 opacity-80">
         A purchase grants a non-exclusive, non-transferable license to publicly display the Licensed
-        Content on any screens within your own licensed premises — the physical business
-        location(s) covered by your tier (Single-Venue, Multi-Venue, or Enterprise). Play it on
-        projectors, TVs, and digital-signage players as ambient atmosphere.
+        Content on any screens within your own licensed premises — the physical business location(s)
+        covered by your tier (Single-Venue, Multi-Venue, or Enterprise). Play it on projectors, TVs,
+        and digital-signage players as ambient atmosphere.
       </p>
 
       <h2 className="mb-3 mt-10 text-xl font-medium">2. What you may not do</h2>
