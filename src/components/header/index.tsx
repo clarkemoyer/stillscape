@@ -52,15 +52,17 @@ const Header: React.FC = () => {
     } catch {
       /* localStorage unavailable (private mode) — fall back to system pref */
     }
+    let nextIsDark: boolean
     if (saved === 'dark' || saved === 'light') {
       root.setAttribute('data-theme', saved)
-      setIsDark(saved === 'dark')
+      nextIsDark = saved === 'dark'
     } else {
-      const prefersDark =
+      nextIsDark =
         typeof window.matchMedia === 'function' &&
         window.matchMedia('(prefers-color-scheme: dark)').matches
-      setIsDark(prefersDark)
     }
+    // eslint-disable-next-line react-hooks/set-state-in-effect -- hydrate client theme preference after SSR mount
+    setIsDark(nextIsDark)
   }, [])
 
   useEffect(() => {

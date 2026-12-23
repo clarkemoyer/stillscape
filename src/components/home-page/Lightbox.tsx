@@ -1,13 +1,6 @@
 'use client'
 
-import React, {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useRef,
-  useState,
-} from 'react'
+import React, { createContext, useCallback, useContext, useEffect, useRef, useState } from 'react'
 
 /**
  * Full-screen video lightbox with a shared, page-wide state.
@@ -48,8 +41,7 @@ interface LightboxState {
   trigger?: HTMLElement | null
 }
 
-const FOCUSABLE =
-  'button, [href], video, input, select, textarea, [tabindex]:not([tabindex="-1"])'
+const FOCUSABLE = 'button, [href], video, input, select, textarea, [tabindex]:not([tabindex="-1"])'
 
 interface LightboxProps extends LightboxState {
   onClose: () => void
@@ -61,8 +53,7 @@ const Lightbox: React.FC<LightboxProps> = ({ src, title, trigger, onClose }) => 
 
   useEffect(() => {
     // Capture the element to restore focus to (prefer the explicit trigger).
-    const restoreTo =
-      trigger ?? (document.activeElement as HTMLElement | null)
+    const restoreTo = trigger ?? (document.activeElement as HTMLElement | null)
 
     const focusTimer = window.setTimeout(() => closeRef.current?.focus(), 0)
 
@@ -75,9 +66,9 @@ const Lightbox: React.FC<LightboxProps> = ({ src, title, trigger, onClose }) => 
       if (e.key !== 'Tab') return
       const dialog = dialogRef.current
       if (!dialog) return
-      const focusables = Array.from(
-        dialog.querySelectorAll<HTMLElement>(FOCUSABLE)
-      ).filter((el) => !el.hasAttribute('disabled'))
+      const focusables = Array.from(dialog.querySelectorAll<HTMLElement>(FOCUSABLE)).filter(
+        (el) => !el.hasAttribute('disabled')
+      )
       if (focusables.length === 0) return
       const first = focusables[0]
       const last = focusables[focusables.length - 1]
@@ -125,7 +116,14 @@ const Lightbox: React.FC<LightboxProps> = ({ src, title, trigger, onClose }) => 
           aria-label="Close video"
           ref={closeRef}
         >
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" aria-hidden="true">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            strokeWidth="2.2"
+            strokeLinecap="round"
+            aria-hidden="true"
+          >
             <path d="M6 6l12 12M18 6L6 18" />
           </svg>
         </button>
@@ -154,9 +152,7 @@ export const LightboxProvider: React.FC<{ children: React.ReactNode }> = ({ chil
       title: opts?.title,
       trigger:
         opts?.trigger ??
-        (typeof document !== 'undefined'
-          ? (document.activeElement as HTMLElement | null)
-          : null),
+        (typeof document !== 'undefined' ? (document.activeElement as HTMLElement | null) : null),
     })
   }, [])
 

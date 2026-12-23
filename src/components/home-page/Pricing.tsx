@@ -111,27 +111,48 @@ const Pricing: React.FC = () => {
           ))}
         </div>
 
-        <p className="ss-tdesc" style={{ textAlign: 'center', margin: '18px auto 0', maxWidth: '620px' }}>
+        <p
+          className="ss-tdesc"
+          style={{ textAlign: 'center', margin: '18px auto 0', maxWidth: '620px' }}
+        >
           More than one location? Multi-venue and franchise licensing starts at $399, and an
           optional matched forest soundscape can be added to any scene.
         </p>
 
         <div className="ss-badge-row">
           <span className="ss-mini-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
               <path d="M9 12l2 2 4-4" />
               <circle cx="12" cy="12" r="9" />
             </svg>
             Commercial license included
           </span>
           <span className="ss-mini-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
               <path d="M12 3v12M8 11l4 4 4-4M4 19h16" />
             </svg>
             Instant 4K download
           </span>
           <span className="ss-mini-badge">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              aria-hidden="true"
+            >
               <path d="M4 5h16v11H4zM8 20h8" />
             </svg>
             Plays on any screen

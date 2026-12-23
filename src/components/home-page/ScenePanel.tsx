@@ -112,7 +112,9 @@ const ScenePanel: React.FC<ScenePanelProps> = ({
           type="button"
           className="ss-scene-watch ss-focus"
           aria-label={`Watch ${name} — full screen, with sound`}
-          onClick={(e) => openLightbox(watchSrc as string, { title: name, trigger: e.currentTarget })}
+          onClick={(e) =>
+            openLightbox(watchSrc as string, { title: name, trigger: e.currentTarget })
+          }
         />
       )}
 

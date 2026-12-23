@@ -42,7 +42,8 @@
   --ss-brand-fg: #04140f;
   --ss-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 22px 50px -22px rgba(0, 0, 0, 0.7);
   --ss-shadow-lg: 0 50px 110px -44px rgba(0, 0, 0, 0.85);
-  --ss-bloom: 0 0 0 1px rgba(95, 214, 196, 0.1), 0 26px 60px -26px rgba(0, 0, 0, 0.85),
+  --ss-bloom:
+    0 0 0 1px rgba(95, 214, 196, 0.1), 0 26px 60px -26px rgba(0, 0, 0, 0.85),
     0 0 60px -18px rgba(95, 214, 196, 0.28);
 
   --ss-radius: 18px;
@@ -79,7 +80,8 @@
     --ss-brand-fg: #f4fbf9;
     --ss-shadow: 0 1px 2px rgba(12, 26, 22, 0.05), 0 12px 32px -14px rgba(12, 26, 22, 0.16);
     --ss-shadow-lg: 0 34px 76px -32px rgba(10, 40, 36, 0.32);
-    --ss-bloom: 0 1px 2px rgba(12, 26, 22, 0.05), 0 20px 48px -22px rgba(10, 40, 36, 0.24),
+    --ss-bloom:
+      0 1px 2px rgba(12, 26, 22, 0.05), 0 20px 48px -22px rgba(10, 40, 36, 0.24),
       0 0 44px -20px rgba(14, 125, 112, 0.22);
   }
 }
@@ -102,7 +104,8 @@
   --ss-brand-fg: #04140f;
   --ss-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 22px 50px -22px rgba(0, 0, 0, 0.7);
   --ss-shadow-lg: 0 50px 110px -44px rgba(0, 0, 0, 0.85);
-  --ss-bloom: 0 0 0 1px rgba(95, 214, 196, 0.1), 0 26px 60px -26px rgba(0, 0, 0, 0.85),
+  --ss-bloom:
+    0 0 0 1px rgba(95, 214, 196, 0.1), 0 26px 60px -26px rgba(0, 0, 0, 0.85),
     0 0 60px -18px rgba(95, 214, 196, 0.28);
 }
 :root[data-theme='light'] {
@@ -122,7 +125,8 @@
   --ss-brand-fg: #f4fbf9;
   --ss-shadow: 0 1px 2px rgba(12, 26, 22, 0.05), 0 12px 32px -14px rgba(12, 26, 22, 0.16);
   --ss-shadow-lg: 0 34px 76px -32px rgba(10, 40, 36, 0.32);
-  --ss-bloom: 0 1px 2px rgba(12, 26, 22, 0.05), 0 20px 48px -22px rgba(10, 40, 36, 0.24),
+  --ss-bloom:
+    0 1px 2px rgba(12, 26, 22, 0.05), 0 20px 48px -22px rgba(10, 40, 36, 0.24),
     0 0 44px -20px rgba(14, 125, 112, 0.22);
 }
 
@@ -160,8 +164,16 @@ body {
 body {
   margin: 0;
   font-family:
-    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial,
-    'Apple Color Emoji', 'Segoe UI Emoji', sans-serif;
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    Helvetica,
+    Arial,
+    'Apple Color Emoji',
+    'Segoe UI Emoji',
+    sans-serif;
   background: var(--ss-bg);
   color: var(--ss-ink);
   line-height: 1.62;
@@ -172,7 +184,14 @@ body {
 }
 #header {
   font-family:
-    ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif !important;
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif !important;
 }
 .aria-font {
   font-family: var(--font-open-sans), sans-serif !important;

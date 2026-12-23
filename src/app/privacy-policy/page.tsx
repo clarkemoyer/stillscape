@@ -45,8 +45,8 @@ export default function PrivacyPolicy() {
 
       <h2 className="mb-3 mt-10 text-xl font-medium">Your choices</h2>
       <p className="mb-6 opacity-80">
-        You may request access to, correction of, or deletion of the information you have shared with
-        us at any time by getting in touch.
+        You may request access to, correction of, or deletion of the information you have shared
+        with us at any time by getting in touch.
       </p>
 
       <p className="mt-10 text-sm opacity-60">
